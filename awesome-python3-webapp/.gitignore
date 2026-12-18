@@ -1,0 +1,8 @@
+# 虚拟环境
+venv/
+# pycharm 配置
+.idea/
+*.iml
+# 缓存、日志
+_pycache_/
+*.pyc
